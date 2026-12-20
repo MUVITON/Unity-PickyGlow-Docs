@@ -1,6 +1,6 @@
 # Picky Glow
 
-![](https://img.shields.io/badge/unity-6000.0%2B-000.svg) ![](https://img.shields.io/badge/render%20pipeline-URP%2017.0.3%2B-blue.svg) ![](https://img.shields.io/badge/version-1.0.0-green.svg)
+![](https://img.shields.io/badge/unity-6000.6%2B-000.svg) ![](https://img.shields.io/badge/render%20pipeline-URP%2017.6.0%2B-blue.svg) ![](https://img.shields.io/badge/version-1.0.0-green.svg)
 
 A selective geometry glow and outline solution for Unity (**URP**). Built around an automatically injected Render Graph pass (`UnsafePass`), **Picky Glow** requires only a single component — no manual Renderer Feature configuration — and supports multi-scale bloom pyramids, selectable **Gaussian** and **Dual Kawase** blur algorithms, HDR colors, stencil filtering, Edit Mode preview, and custom mask materials.
 
@@ -10,8 +10,8 @@ A selective geometry glow and outline solution for Unity (**URP**). Built around
 
 ## Requirements
 
-- **Unity 6 (6000.0)** or newer.
-- **Universal Render Pipeline (URP) 17.0.3** or newer *(natively supports Render Graph via `UnsafePass`, with all rendering steps cleanly grouped in the Frame Debugger)*.
+- **Unity 6.6 (6000.6.4f1)** or newer.
+- **Universal Render Pipeline (URP) 17.6.0** or newer *(natively supports Render Graph via `UnsafePass`, with all rendering steps cleanly grouped in the Frame Debugger)*.
 - *Built-in Render Pipeline and HDRP are not supported.*
 
 ## Installation
