@@ -1,0 +1,437 @@
+/* =========================================================
+   Picky Glow README — Markdown PDF stylesheet
+   ========================================================= */
+
+/* Inline code: keep fenced C# syntax highlighting untouched. */
+:not(pre) > code {
+    color: #1e293b !important;
+    background-color: #f1f5f9 !important;
+    padding: 0.16em 0.38em !important;
+    border-radius: 4px !important;
+    font-family: Consolas, monospace !important;
+    font-size: 85% !important;
+}
+
+a {
+    color: #0284c7 !important;
+}
+
+/* ---------------------------------------------------------
+   Heading hierarchy
+   --------------------------------------------------------- */
+
+h1 {
+    color: #0b1f33 !important;
+    font-size: 26pt !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    margin-top: 0.7em !important;
+    margin-bottom: 0.45em !important;
+}
+
+h2 {
+    color: #0f2942 !important;
+    font-size: 20pt !important;
+    font-weight: 700 !important;
+    line-height: 1.25 !important;
+    margin-top: 1.05em !important;
+    margin-bottom: 0.5em !important;
+    padding-bottom: 0.18em !important;
+    border-bottom: 2px solid #0ea5e9 !important;
+}
+
+h3 {
+    color: #163654 !important;
+    font-size: 15pt !important;
+    font-weight: 700 !important;
+    line-height: 1.25 !important;
+    margin-top: 1em !important;
+    margin-bottom: 0.4em !important;
+}
+
+/* Treat API type headings as one heading, not separate code badges. */
+h3:has(> code) {
+    color: #0f3554 !important;
+    background-color: #f0f9ff !important;
+    border-left: 4px solid #0ea5e9 !important;
+    border-radius: 0 4px 4px 0 !important;
+    padding: 0.28em 0.55em !important;
+    margin-top: 1.05em !important;
+    margin-bottom: 0.5em !important;
+}
+
+/* Inline code inside an API type heading belongs to the heading text. */
+h3 > code {
+    color: inherit !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    font-family: Consolas, monospace !important;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    line-height: inherit !important;
+    vertical-align: baseline !important;
+}
+
+h4 {
+    color: #1e3a5f !important;
+    font-size: 12pt !important;
+    font-weight: 700 !important;
+    line-height: 1.25 !important;
+    margin-top: 0.85em !important;
+    margin-bottom: 0.35em !important;
+}
+
+/* Keep headings visually connected to the content below. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+}
+
+h3 + table {
+    margin-top: 0.35em !important;
+}
+
+/* ---------------------------------------------------------
+   Callouts / Notes (blockquotes)
+   --------------------------------------------------------- */
+
+blockquote {
+    margin: 0.65em 0 !important;
+    padding: 0.55em 0.85em !important;
+    color: #1e293b !important;
+    background-color: #f0f9ff !important;
+    border-left: 4px solid #0ea5e9 !important;
+    border-radius: 0 6px 6px 0 !important;
+    font-size: 9.5pt !important;
+    line-height: 1.42 !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+}
+
+blockquote p {
+    margin: 0 !important;
+}
+
+/* ---------------------------------------------------------
+   Hero banner, component screenshots & code block captions
+   --------------------------------------------------------- */
+
+/* Hero preview image */
+img[width="800"] {
+    max-width: 100% !important;
+    height: auto !important;
+    border-radius: 6px !important;
+}
+
+/* Keep screenshots under component headings attached to the description below. */
+h3 + img,
+h3 + p:has(> img:only-child) {
+    display: block !important;
+    margin-top: 0.35em !important;
+    margin-bottom: 0.5em !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+}
+
+/* Slightly compact wide Inspector screenshots so the section fits cleanly. */
+img[width="500"],
+img[width="550"] {
+    width: 440px !important;
+    max-width: 100% !important;
+    height: auto !important;
+    border-radius: 6px !important;
+}
+
+/* Make intro captions before code blocks stand out and stay glued to the block. */
+p:has(+ pre) {
+    color: #163654 !important;
+    font-size: 10.5pt !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+    margin-top: 0.8em !important;
+    margin-bottom: 0.3em !important;
+    padding-left: 0.55em !important;
+    border-left: 3px solid #0ea5e9 !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+}
+
+p:has(+ pre) > code {
+    color: #0f3554 !important;
+    background-color: #e0f2fe !important;
+    font-weight: 700 !important;
+}
+
+/* Code blocks: compact monospace sizing to prevent awkward comment wrapping. */
+pre {
+    margin-top: 0.3em !important;
+    margin-bottom: 0.75em !important;
+    padding: 0.7em 0.95em !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 6px !important;
+    font-size: 8.5pt !important;
+    line-height: 1.38 !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+}
+
+pre > code {
+    font-family: Consolas, monospace !important;
+    font-size: inherit !important;
+    line-height: inherit !important;
+}
+
+/* ---------------------------------------------------------
+   Lists — especially Quick Start & Component Reference
+   --------------------------------------------------------- */
+
+ol,
+ul {
+    padding-left: 1.7em !important;
+    margin-top: 0.3em !important;
+    margin-bottom: 0.6em !important;
+}
+
+li {
+    padding-left: 0.22em !important;
+    margin-top: 0.16em !important;
+    margin-bottom: 0.16em !important;
+    line-height: 1.4 !important;
+}
+
+/* Keep regular list items and compact nested groups (<= 5 sub-items) intact on one page. */
+li:not(:has(> ul > li:nth-child(6), > ol > li:nth-child(6))) {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+}
+
+/* Keep short lists (<= 3 items) together without splitting 1-and-1. */
+ul:not(:has(> li:nth-child(4))),
+ol:not(:has(> li:nth-child(4))) {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+}
+
+/* Keep an intro paragraph attached to a following short list so the whole section moves together if needed. */
+p:has(+ ul:not(:has(> li:nth-child(4)))),
+p:has(+ ol:not(:has(> li:nth-child(4)))) {
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+}
+
+/* Never detach a parent bullet label from its nested list. */
+li > ul,
+li > ol {
+    margin-top: 0.15em !important;
+    margin-bottom: 0.2em !important;
+    page-break-before: avoid !important;
+    break-before: avoid !important;
+}
+
+li > p {
+    margin-top: 0.15em !important;
+    margin-bottom: 0.15em !important;
+}
+
+/* Keep short inline code tokens together inside lists. */
+li code {
+    white-space: nowrap !important;
+}
+
+ol > li::marker {
+    color: #0284c7 !important;
+    font-weight: 700 !important;
+}
+
+/* ---------------------------------------------------------
+   Tables
+   --------------------------------------------------------- */
+
+table {
+    width: 100% !important;
+    table-layout: fixed !important;
+    border-collapse: collapse !important;
+    font-size: 9pt !important;
+    line-height: 1.38 !important;
+    page-break-inside: auto;
+    break-inside: auto;
+}
+
+thead {
+    display: table-header-group;
+}
+
+tfoot {
+    display: table-footer-group;
+}
+
+tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+th,
+td {
+    padding: 0.42em 0.55em !important;
+    vertical-align: top !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+}
+
+table:has(th) thead th {
+    color: #0f2942 !important;
+    background-color: #f0f9ff !important;
+    border-bottom: 2px solid #bae6fd !important;
+    font-weight: 700 !important;
+    text-align: left !important;
+}
+
+/* 3-column API tables (Member | Range / Default | Description) */
+table:has(th:nth-child(3)) th:first-child,
+table:has(th:nth-child(3)) td:first-child {
+    width: 39% !important;
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+table:has(th:nth-child(3)) th:nth-child(2),
+table:has(th:nth-child(3)) td:nth-child(2) {
+    width: 24% !important;
+    overflow-wrap: break-word !important;
+}
+
+table:has(th:nth-child(3)) th:nth-child(3),
+table:has(th:nth-child(3)) td:nth-child(3) {
+    width: 37% !important;
+}
+
+table:has(th:nth-child(3)) td:first-child > code,
+table:has(th:nth-child(3)) td:nth-child(2) > code {
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+    font-size: 78% !important;
+}
+
+/* 2-column API tables fallback (Member | Description) */
+table:has(th):not(:has(th:nth-child(3))) th:first-child,
+table:has(th):not(:has(th:nth-child(3))) td:first-child {
+    width: 43% !important;
+    white-space: nowrap !important;
+}
+
+table:has(th):not(:has(th:nth-child(3))) th:nth-child(2),
+table:has(th):not(:has(th:nth-child(3))) td:nth-child(2) {
+    width: 57% !important;
+}
+
+table:has(th):not(:has(th:nth-child(3))) td:first-child > code {
+    white-space: nowrap !important;
+    font-size: 80% !important;
+}
+
+/* Keep compact API tables (<= 12 rows) intact; let longer tables flow cleanly. */
+table:has(th):not(:has(tbody tr:nth-child(13))) {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+}
+
+/* Image galleries: equal-width columns and equal rendered image widths. */
+table:has(img) {
+    width: 100% !important;
+    table-layout: fixed !important;
+}
+
+table:has(img) td {
+    width: 50% !important;
+    padding: 0 10px !important;
+    border-bottom: 0 !important;
+    vertical-align: top !important;
+}
+
+table:has(img) img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 auto !important;
+}
+
+/* ---------------------------------------------------------
+   Pagination
+   --------------------------------------------------------- */
+
+@media print {
+    /* Avoid splitting standalone visual and code blocks. */
+    img,
+    figure,
+    pre,
+    blockquote {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+    }
+
+    /* Keep list items, compact nested groups, and short lists intact. */
+    li:not(:has(> ul > li:nth-child(6), > ol > li:nth-child(6))),
+    ul:not(:has(> li:nth-child(4))),
+    ol:not(:has(> li:nth-child(4))) {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+    }
+
+    li > ul,
+    li > ol {
+        page-break-before: avoid !important;
+        break-before: avoid !important;
+    }
+
+    /* Allow long API tables to flow across pages, keeping compact tables whole. */
+    table {
+        page-break-inside: auto;
+        break-inside: auto;
+    }
+
+    table:has(th):not(:has(tbody tr:nth-child(13))) {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+    }
+
+    /* Keep component screenshots, code captions, and intro paragraphs attached. */
+    h3 + img,
+    h3 + p:has(> img:only-child),
+    p:has(+ pre),
+    p:has(+ ul:not(:has(> li:nth-child(4)))),
+    p:has(+ ol:not(:has(> li:nth-child(4)))) {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+    }
+
+    /* Start major component section on a fresh page when followed directly by a component heading. */
+    h2:has(+ h3) {
+        page-break-before: always !important;
+        break-before: page !important;
+    }
+
+    /* Keep component intro glued to its first subheading or list. */
+    h3 + img + p:has(+ h4),
+    h3 + img + p:has(+ ul),
+    h3 + img + p:has(+ ol),
+    h3 + p:has(> img:only-child) + p:has(+ h4),
+    h3 + p:has(> img:only-child) + p:has(+ ul),
+    h3 + p:has(> img:only-child) + p:has(+ ol) {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+    }
+
+    /* Prevent very short text fragments at page boundaries. */
+    p,
+    li {
+        orphans: 3;
+        widows: 3;
+    }
+}

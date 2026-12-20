@@ -1,0 +1,7 @@
+{
+  "markdown-pdf.styles": [
+    "pdf-style.css"
+  ],
+  "markdown-pdf.stylesRelativePathFile": true,
+  "markdown-pdf.includeDefaultStyles": true
+}
