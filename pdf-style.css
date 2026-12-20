@@ -2,11 +2,17 @@
    Picky Glow README — Markdown PDF stylesheet
    ========================================================= */
 
+p {
+    margin-top: 0.35em !important;
+    margin-bottom: 0.42em !important;
+    line-height: 1.38 !important;
+}
+
 /* Inline code: keep fenced C# syntax highlighting untouched. */
 :not(pre) > code {
     color: #1e293b !important;
     background-color: #f1f5f9 !important;
-    padding: 0.16em 0.38em !important;
+    padding: 0.14em 0.34em !important;
     border-radius: 4px !important;
     font-family: Consolas, monospace !important;
     font-size: 85% !important;
@@ -25,28 +31,28 @@ h1 {
     font-size: 26pt !important;
     font-weight: 700 !important;
     line-height: 1.2 !important;
-    margin-top: 0.7em !important;
+    margin-top: 0.6em !important;
     margin-bottom: 0.45em !important;
 }
 
 h2 {
     color: #0f2942 !important;
-    font-size: 20pt !important;
+    font-size: 18pt !important;
     font-weight: 700 !important;
     line-height: 1.25 !important;
-    margin-top: 1.05em !important;
-    margin-bottom: 0.5em !important;
-    padding-bottom: 0.18em !important;
+    margin-top: 0.65em !important;
+    margin-bottom: 0.35em !important;
+    padding-bottom: 0.16em !important;
     border-bottom: 2px solid #0ea5e9 !important;
 }
 
 h3 {
     color: #163654 !important;
-    font-size: 15pt !important;
+    font-size: 14.5pt !important;
     font-weight: 700 !important;
     line-height: 1.25 !important;
-    margin-top: 1em !important;
-    margin-bottom: 0.4em !important;
+    margin-top: 0.8em !important;
+    margin-bottom: 0.35em !important;
 }
 
 /* Treat API type headings as one heading, not separate code badges. */
@@ -55,9 +61,9 @@ h3:has(> code) {
     background-color: #f0f9ff !important;
     border-left: 4px solid #0ea5e9 !important;
     border-radius: 0 4px 4px 0 !important;
-    padding: 0.28em 0.55em !important;
-    margin-top: 1.05em !important;
-    margin-bottom: 0.5em !important;
+    padding: 0.26em 0.55em !important;
+    margin-top: 0.4em !important;
+    margin-bottom: 0.45em !important;
 }
 
 /* Inline code inside an API type heading belongs to the heading text. */
@@ -76,11 +82,11 @@ h3 > code {
 
 h4 {
     color: #1e3a5f !important;
-    font-size: 12pt !important;
+    font-size: 11.5pt !important;
     font-weight: 700 !important;
     line-height: 1.25 !important;
-    margin-top: 0.85em !important;
-    margin-bottom: 0.35em !important;
+    margin-top: 0.6em !important;
+    margin-bottom: 0.25em !important;
 }
 
 /* Keep headings visually connected to the content below. */
@@ -95,7 +101,7 @@ h6 {
 }
 
 h3 + table {
-    margin-top: 0.35em !important;
+    margin-top: 0.3em !important;
 }
 
 /* ---------------------------------------------------------
@@ -103,27 +109,32 @@ h3 + table {
    --------------------------------------------------------- */
 
 blockquote {
-    margin: 0.65em 0 !important;
-    padding: 0.55em 0.85em !important;
+    margin: 0.38em 0 !important;
+    padding: 0.4em 0.75em !important;
     color: #1e293b !important;
     background-color: #f0f9ff !important;
     border-left: 4px solid #0ea5e9 !important;
     border-radius: 0 6px 6px 0 !important;
-    font-size: 9.5pt !important;
-    line-height: 1.42 !important;
+    font-size: 9.2pt !important;
+    line-height: 1.35 !important;
     page-break-inside: avoid !important;
     break-inside: avoid !important;
 }
 
 blockquote p {
     margin: 0 !important;
+    line-height: 1.35 !important;
 }
 
 /* ---------------------------------------------------------
    Hero banner, component screenshots & code block captions
    --------------------------------------------------------- */
 
-/* Hero preview image */
+/* Hero preview image on cover page */
+p:has(> img[width="800"]) {
+    margin-top: 1.1em !important;
+}
+
 img[width="800"] {
     max-width: 100% !important;
     height: auto !important;
@@ -135,7 +146,7 @@ h3 + img,
 h3 + p:has(> img:only-child) {
     display: block !important;
     margin-top: 0.35em !important;
-    margin-bottom: 0.5em !important;
+    margin-bottom: 0.45em !important;
     page-break-after: avoid !important;
     break-after: avoid !important;
 }
@@ -152,10 +163,10 @@ img[width="550"] {
 /* Make intro captions before code blocks stand out and stay glued to the block. */
 p:has(+ pre) {
     color: #163654 !important;
-    font-size: 10.5pt !important;
+    font-size: 10pt !important;
     font-weight: 700 !important;
     line-height: 1.35 !important;
-    margin-top: 0.8em !important;
+    margin-top: 0.65em !important;
     margin-bottom: 0.3em !important;
     padding-left: 0.55em !important;
     border-left: 3px solid #0ea5e9 !important;
@@ -172,8 +183,8 @@ p:has(+ pre) > code {
 /* Code blocks: compact monospace sizing to prevent awkward comment wrapping. */
 pre {
     margin-top: 0.3em !important;
-    margin-bottom: 0.75em !important;
-    padding: 0.7em 0.95em !important;
+    margin-bottom: 0.65em !important;
+    padding: 0.65em 0.9em !important;
     border: 1px solid #cbd5e1 !important;
     border-radius: 6px !important;
     font-size: 8.5pt !important;
@@ -194,16 +205,16 @@ pre > code {
 
 ol,
 ul {
-    padding-left: 1.7em !important;
-    margin-top: 0.3em !important;
-    margin-bottom: 0.6em !important;
+    padding-left: 1.65em !important;
+    margin-top: 0.2em !important;
+    margin-bottom: 0.38em !important;
 }
 
 li {
-    padding-left: 0.22em !important;
-    margin-top: 0.16em !important;
-    margin-bottom: 0.16em !important;
-    line-height: 1.4 !important;
+    padding-left: 0.2em !important;
+    margin-top: 0.08em !important;
+    margin-bottom: 0.08em !important;
+    line-height: 1.34 !important;
 }
 
 /* Keep regular list items and compact nested groups (<= 5 sub-items) intact on one page. */
@@ -212,16 +223,16 @@ li:not(:has(> ul > li:nth-child(6), > ol > li:nth-child(6))) {
     break-inside: avoid !important;
 }
 
-/* Keep short lists (<= 3 items) together without splitting 1-and-1. */
-ul:not(:has(> li:nth-child(4))),
-ol:not(:has(> li:nth-child(4))) {
+/* Keep short lists (<= 4 items) together without splitting. */
+ul:not(:has(> li:nth-child(5))),
+ol:not(:has(> li:nth-child(5))) {
     page-break-inside: avoid !important;
     break-inside: avoid !important;
 }
 
 /* Keep an intro paragraph attached to a following short list so the whole section moves together if needed. */
-p:has(+ ul:not(:has(> li:nth-child(4)))),
-p:has(+ ol:not(:has(> li:nth-child(4)))) {
+p:has(+ ul:not(:has(> li:nth-child(5)))),
+p:has(+ ol:not(:has(> li:nth-child(5)))) {
     page-break-after: avoid !important;
     break-after: avoid !important;
 }
@@ -229,15 +240,15 @@ p:has(+ ol:not(:has(> li:nth-child(4)))) {
 /* Never detach a parent bullet label from its nested list. */
 li > ul,
 li > ol {
-    margin-top: 0.15em !important;
-    margin-bottom: 0.2em !important;
+    margin-top: 0.1em !important;
+    margin-bottom: 0.14em !important;
     page-break-before: avoid !important;
     break-before: avoid !important;
 }
 
 li > p {
-    margin-top: 0.15em !important;
-    margin-bottom: 0.15em !important;
+    margin-top: 0.1em !important;
+    margin-bottom: 0.1em !important;
 }
 
 /* Keep short inline code tokens together inside lists. */
@@ -259,7 +270,7 @@ table {
     table-layout: fixed !important;
     border-collapse: collapse !important;
     font-size: 9pt !important;
-    line-height: 1.38 !important;
+    line-height: 1.34 !important;
     page-break-inside: auto;
     break-inside: auto;
 }
@@ -279,7 +290,7 @@ tr {
 
 th,
 td {
-    padding: 0.42em 0.55em !important;
+    padding: 0.36em 0.42em !important;
     vertical-align: top !important;
     border-bottom: 1px solid #e2e8f0 !important;
 }
@@ -293,29 +304,39 @@ table:has(th) thead th {
 }
 
 /* 3-column API tables (Member | Range / Default | Description) */
+table:has(th:nth-child(3)) {
+    font-size: 8.8pt !important;
+}
+
 table:has(th:nth-child(3)) th:first-child,
 table:has(th:nth-child(3)) td:first-child {
-    width: 39% !important;
-    white-space: normal !important;
-    overflow-wrap: break-word !important;
+    width: 47% !important;
+    white-space: nowrap !important;
 }
 
 table:has(th:nth-child(3)) th:nth-child(2),
 table:has(th:nth-child(3)) td:nth-child(2) {
-    width: 24% !important;
-    overflow-wrap: break-word !important;
+    width: 23% !important;
+    white-space: nowrap !important;
 }
 
 table:has(th:nth-child(3)) th:nth-child(3),
 table:has(th:nth-child(3)) td:nth-child(3) {
-    width: 37% !important;
+    width: 30% !important;
 }
 
-table:has(th:nth-child(3)) td:first-child > code,
+table:has(th:nth-child(3)) td > code {
+    padding: 0.1em 0.26em !important;
+}
+
+table:has(th:nth-child(3)) td:first-child > code {
+    white-space: nowrap !important;
+    font-size: 7.3pt !important;
+}
+
 table:has(th:nth-child(3)) td:nth-child(2) > code {
-    white-space: normal !important;
-    overflow-wrap: break-word !important;
-    font-size: 78% !important;
+    white-space: nowrap !important;
+    font-size: 7.1pt !important;
 }
 
 /* 2-column API tables fallback (Member | Description) */
@@ -378,8 +399,8 @@ table:has(img) img {
 
     /* Keep list items, compact nested groups, and short lists intact. */
     li:not(:has(> ul > li:nth-child(6), > ol > li:nth-child(6))),
-    ul:not(:has(> li:nth-child(4))),
-    ol:not(:has(> li:nth-child(4))) {
+    ul:not(:has(> li:nth-child(5))),
+    ol:not(:has(> li:nth-child(5))) {
         page-break-inside: avoid !important;
         break-inside: avoid !important;
     }
@@ -401,18 +422,50 @@ table:has(img) img {
         break-inside: avoid !important;
     }
 
-    /* Keep component screenshots, code captions, and intro paragraphs attached. */
+    /* Keep component screenshots, code captions, notes, and intro paragraphs attached. */
     h3 + img,
     h3 + p:has(> img:only-child),
     p:has(+ pre),
-    p:has(+ ul:not(:has(> li:nth-child(4)))),
-    p:has(+ ol:not(:has(> li:nth-child(4)))) {
+    p:has(+ blockquote),
+    p:has(+ ul:not(:has(> li:nth-child(5)))),
+    p:has(+ ol:not(:has(> li:nth-child(5)))) {
         page-break-after: avoid !important;
         break-after: avoid !important;
     }
 
-    /* Start major component section on a fresh page when followed directly by a component heading. */
+    /* Page 2: Requirements, Installation, Quick Start together after cover banner. */
+    body > h2:first-of-type,
+    p:has(img[width="800"]) + h2 {
+        page-break-before: always !important;
+        break-before: page !important;
+    }
+
+    /* Page 3: Component Reference on a fresh page. */
     h2:has(+ h3) {
+        page-break-before: always !important;
+        break-before: page !important;
+    }
+
+    /* Page 4: Advanced — Rendering together on a fresh page. */
+    h4:has(+ ul > li > ul) {
+        page-break-before: always !important;
+        break-before: page !important;
+    }
+
+    /* Page 5: Custom Mask Materials cleanly on a fresh page after HDR Note. */
+    blockquote + h2 {
+        page-break-before: always !important;
+        break-before: page !important;
+    }
+
+    /* Page 6: API properties table cleanly on its own page. */
+    h3:has(> code) {
+        page-break-before: always !important;
+        break-before: page !important;
+    }
+
+    /* Page 7: Demo Scenes, Support, Credits & License together after the API table. */
+    table + h2 {
         page-break-before: always !important;
         break-before: page !important;
     }
