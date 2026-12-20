@@ -10,7 +10,7 @@ A selective geometry glow and outline solution for Unity (**URP**). Built around
 
 ## Requirements
 
-- **Unity 6.6 (6000.6.4f1)** or newer.
+- **Unity 6.6 (6000.6)** or newer.
 - **Universal Render Pipeline (URP) 17.6.0** or newer *(natively supports Render Graph via `UnsafePass`, with all rendering steps cleanly grouped in the Frame Debugger)*.
 - *Built-in Render Pipeline and HDRP are not supported.*
 
